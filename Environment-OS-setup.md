@@ -34,3 +34,6 @@ Deactivate the virtual environment when you're done:
 - deactivate
 ```
 
+### ML step by step
+
+https://machinelearningmastery.com/machine-learning-in-python-step-by-step/
