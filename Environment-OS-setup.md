@@ -42,7 +42,7 @@ python3 -m venv **ml**
 ```
 Activate the virtual environment:
 
-- source myenv/bin/activate
+- source **ml**/bin/activate
 
 
 After activating the environment, your prompt will change to indicate you're working within the virtual environment.
