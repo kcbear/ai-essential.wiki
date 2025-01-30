@@ -14,6 +14,24 @@ https://ubuntu.com/download/server/arm
 
 https://www.strongdm.com/blog/ssh-passwordless-login
 
+### GUI X forwarding over ssh
+
+sudo apt install xauth x11-apps
+sudo systemctl restart ssh
+
+You’ll need an X11 server running on your macOS host to display the graphical applications. The most popular one is XQuartz.
+
+Install XQuartz on macOS:
+
+Download the latest version of XQuartz from [here](https://www.xquartz.org/).
+Install the package and restart your macOS machine if required.
+Launch XQuartz:
+
+Open XQuartz from the Applications folder after installation.
+It should now be running in the background.
+
+
+
 ### SETUP PYTHON
 
 sudo apt install python3-pip
