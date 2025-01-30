@@ -16,8 +16,8 @@ https://www.strongdm.com/blog/ssh-passwordless-login
 
 ### GUI X forwarding over ssh
 
-sudo apt install xauth x11-apps
-sudo systemctl restart ssh
+- sudo apt install xauth x11-apps
+- sudo systemctl restart ssh
 
 You’ll need an X11 server running on your macOS host to display the graphical applications. The most popular one is XQuartz.
 
@@ -29,6 +29,33 @@ Launch XQuartz:
 
 Open XQuartz from the Applications folder after installation.
 It should now be running in the background.
+
+
+Activate the Virtual Environment (if it’s not already activated):
+
+Install Tkinter in the Virtual Environment: Use the system package manager apt to install tkinter, as it’s not part of the Python package index (pip):
+
+- sudo apt install python3-tk
+
+
+```
+
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+(ml) kcbear@ubuntu64:~$ python3
+Python 3.12.3 (main, Jan 17 2025, 18:03:48) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import tkinter
+>>> import matplotlib
+>>> matplotlib.use('TkAgg')  # Use TkAgg backend
+>>> import matplotlib.pyplot as plt
+>>> plt.plot([0, 1, 2], [0, 1, 4])
+
+[<matplotlib.lines.Line2D object at 0xffcd46d25100>]
+>>> plt.show()
+
+```
+![image](https://github.com/user-attachments/assets/dfb943ce-134c-416c-b963-bc0453183805)
 
 
 
