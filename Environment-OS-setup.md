@@ -8,6 +8,10 @@ https://ubuntu.com/download/server/arm
 
 - OS username: kcbear
 
+### keyless login
+
+- Going forward using ssh into the VM with NAT configuration
+
 https://www.strongdm.com/blog/ssh-passwordless-login
 
 ### SETUP PYTHON
