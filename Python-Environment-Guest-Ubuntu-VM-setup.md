@@ -58,6 +58,20 @@ Type "help", "copyright", "credits" or "license" for more information.
 ![image](https://github.com/user-attachments/assets/dfb943ce-134c-416c-b963-bc0453183805)
 
 
+To avoid stating plt explicitly everytime
+```
+import matplotlib
+matplotlib.use('TkAgg')  # Use TkAgg backend
+import matplotlib.pyplot as plt
+```
+
+
+
+On Linux or macOS: ~/.config/matplotlib/matplotlibrc, create or modify such file:
+```
+backend: TkAgg
+```
+
 
 ### SETUP PYTHON
 
