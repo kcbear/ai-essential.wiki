@@ -2,6 +2,8 @@ https://blogs.vmware.com/teamfusion/2024/05/fusion-pro-now-available-free-for-pe
 
 ### [VMware Fusion Pro Download](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware+Fusion)
 
+- Be mindful about initial disk space allocation in VMware as you cannot reduce it afterwards(only increase)
+
 https://partnerweb.vmware.com/GOSIG/home.html
 
 https://ubuntu.com/download/server/arm
